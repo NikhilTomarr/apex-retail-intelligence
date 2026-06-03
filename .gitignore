@@ -1,0 +1,13 @@
+# Ignore videos, datasets, spreadsheets
+data/
+*.csv
+*.xlsx
+
+# Ignore AI model weights
+*.pt
+
+# Ignore Python cache and environments
+__pycache__/
+*.pyc
+venv/
+.env
